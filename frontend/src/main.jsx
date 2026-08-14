@@ -5,6 +5,7 @@ import "antd/dist/reset.css";
 import { App as AntApp } from "antd";
 import App from "./App";
 import { ThemeProvider } from './context/ThemeContext.jsx';
+import { SpeedInsights } from "@vercel/speed-insights/react";
 
 
 createRoot(document.getElementById("root")).render(
@@ -12,6 +13,7 @@ createRoot(document.getElementById("root")).render(
     <AntApp>
       <ThemeProvider>
         <App />
+        <SpeedInsights />
       </ThemeProvider>
     </AntApp>
   </StrictMode>
