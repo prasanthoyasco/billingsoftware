@@ -359,8 +359,8 @@ export default function KDSPage() {
                       <div className="flex justify-between items-start gap-2">
                         <div className="min-w-0 flex-1">
                           <p className={`font-black text-xs leading-snug ${item.preparation_status === 'Cancelled' ? 'line-through text-slate-400' : 'text-slate-800'}`}>
-                            <span className={`text-sm font-black mr-1 ${item.preparation_status === 'Cancelled' ? 'text-slate-400' : 'text-indigo-600'}`}>{item.quantity} x </span>
-                            {item.product_name}
+                            <span className={`text-sm font-black mr-1 ${item.preparation_status === 'Cancelled' ? 'text-slate-400' : 'text-indigo-600'}`}>{item.quantity} x {item.product?.product_name || item.product_name}</span>
+
                           </p>
                           {getModifiersArray(item.modifiers).length > 0 && (
                             <div className="mt-1 flex flex-wrap gap-1">
